@@ -1,64 +1,79 @@
 /* Member 1 owns styles for homepage, shared navigation, staff sign-in, and dashboard. */
+
+/* === Typography === */
 body {
   font-family: 'DM Sans', sans-serif;
   color: #1a1a1a;
 }
 
-h1, h2, h3, .site-name {
+h1,
+h2,
+h3,
+.site-name {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 800;
 }
-body[data-page="index"] .site-header{
-    display: flex;
-    padding: 10px;
+
+/* === Homepage Header & Navigation === */
+/* Scoped under body[data-page="index"] so admin pages loading home.css keep their base.css layout. */
+body[data-page="index"] .site-header {
+  display: flex;
+  padding: 10px;
 }
-body[data-page="index"] .header-content{
-    display :flex ;
-    align-items: center;
+
+body[data-page="index"] .header-content {
+  display: flex;
+  align-items: center;
 }
-body[data-page="index"] .site-nav{
-    display: flex;
-    align-items: center;
-    flex: 1 ;
-    gap: 32px;
+
+body[data-page="index"] .site-nav {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 32px;
 }
-body[data-page="index"] .site-nav a:last-child{
-    margin-left: auto;
-    background-color: var(--color-accent);
-    padding: 10px 28px;
-    border-radius: 999px;
-    transition: background-color 0.2s ease;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+
+body[data-page="index"] .site-nav a {
+  color: var(--color-text);
+  padding: 8px 14px;
+  text-decoration: none;
 }
-body[data-page="index"] .site-nav a:first-child{
-    margin-left: auto;
+
+/* margin-left: auto on both first and last links centers the middle nav links while pushing Bag to the far right. */
+body[data-page="index"] .site-nav a:first-child {
+  margin-left: auto;
 }
-body[data-page="index"] .site-nav a{
-    color: var(--color-text);
-    padding: 8px 14px;
-    text-decoration: none;
+
+body[data-page="index"] .site-nav a:last-child {
+  margin-left: auto;
+  background-color: var(--color-accent);
+  padding: 10px 28px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
+
+/* === Hero Banner === */
+/* Scoped to index so .starter-panel on admin pages stays unstyled by homepage hero rules. */
 body[data-page="index"] .starter-panel {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 40px;
-  background-color:var(--color-accent);
+  background-color: var(--color-accent);
   border-radius: 28px;
   padding: 28px 32px 28px 56px;
   margin: 10px 0 0;
-  
 }
 
-
-/* Left column */
 .hero-content {
   flex: 1;
   color: #1a1a1a;
 }
 
+/* clamp() scales the hero heading smoothly between mobile and desktop widths. */
 .hero-content h1 {
   font-size: clamp(2.25rem, 5vw, 4rem);
   font-weight: 600;
@@ -84,7 +99,7 @@ body[data-page="index"] .starter-panel .starter-links {
 
 body[data-page="index"] .starter-panel .starter-links a {
   text-decoration: none;
-  color:var(--color-text);
+  color: var(--color-text);
   font-weight: 700;
   font-size: 16px;
   padding: 14px 32px;
@@ -108,6 +123,7 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   max-width: 460px;
 }
 
+/* aspect-ratio locks the photo proportions while width: 100% keeps it fluid. */
 .hero-media img {
   width: 100%;
   height: auto;
@@ -117,14 +133,17 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   object-fit: cover;
 }
 
-.arrivals-section{
-    margin-top: 56px;
+/* === New Arrivals Section & Drink Cards === */
+.arrivals-section {
+  margin-top: 56px;
 }
+
 .section-header {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
 }
+
 .section-eyebrow {
   display: block;
   font-size: 12px;
@@ -133,34 +152,41 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   color: #8c5a2b;
   margin-bottom: 6px;
 }
+
 .section-header h2 {
   font-size: 32px;
   font-weight: 800;
   color: #1a1a1a;
   margin: 0;
 }
+
 .section-subtitle {
   margin: 6px 0 15px 0px;
   font-size: 15px;
   color: #555;
 }
-.view-all-link{
-    text-decoration: none;
-    color: #1a1a1a;
-    font-weight: 700;
-    font-size: 15px;
-    padding-bottom: 4px;
-    border-bottom: 2px solid #ffd400;   
-    margin-bottom: 10px;
+
+.view-all-link {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 700;
+  font-size: 15px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #ffd400;
+  margin-bottom: 10px;
 }
+
 .view-all-link:hover {
   opacity: 0.75;
 }
-.drink-list{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
+
+.drink-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
 }
+
+/* flex: 1 1 280px creates a responsive multi-column card grid that wraps cleanly on narrow screens. */
 .drink-card {
   flex: 1 1 280px;
   background-color: #ffffff;
@@ -171,6 +197,7 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   justify-content: space-between;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
 }
+
 .drink-thumb {
   width: 100%;
   height: 220px;
@@ -179,34 +206,38 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   background-color: #f7f3eb;
   margin-bottom: 16px;
 }
+
 .drink-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
-.drink-meta{
-    display: flex;
-    flex-direction: column;
 
+.drink-meta {
+  display: flex;
+  flex-direction: column;
 }
+
 .drink-meta h3 {
   font-size: 18px;
   font-weight: 700;
   color: #1a1a1a;
   margin: 0;
 }
+
 .drink-price {
   font-size: 16px;
-  
   color: #1f1818;
   margin: 10px 0 15px 0;
 }
+
 .drink-actions {
   display: flex;
   align-items: center;
   gap: 10px;
 }
+
 .btn-detail,
 .btn-cart {
   flex: 1;
@@ -219,41 +250,50 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   text-decoration: none;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
+
+.btn-detail {
+  background-color: var(--color-surface);
+}
+
 .btn-detail:hover {
   background-color: var(--color-accent);
 }
-.btn-detail{
-    background-color: var(--color-surface);
+
+.btn-cart {
+  border: none;
+  background-color: var(--color-accent);
 }
-.btn-cart{
-    border: none;
-    background-color: var(--color-accent);
-}
+
 .btn-cart:hover {
   border: none;
   background-color: var(--color-surface);
   transform: translateY(-1px);
 }
 
+/* === Drink Categories === */
 .Type-drinks {
   margin-top: 60px;
 }
+
 .Find-drinks h2 {
   font-size: 32px;
   font-weight: 800;
   color: #1a1a1a;
   margin: 0 0 6px 0;
 }
+
 .Find-drinks p {
   font-size: 15px;
   color: #666;
   margin: 0 0 24px 0;
 }
+
 .All-drinks {
   display: flex;
   gap: 18px;
   flex-wrap: wrap;
 }
+
 .All-drinks .category-card {
   flex: 1 1 160px;
   height: 100px;
@@ -267,6 +307,8 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   font-size: 16px;
   transition: transform 0.2s ease, filter 0.2s ease;
 }
+
+/* Alternate green and pink pastel card tints across the category list. */
 .All-drinks .category-card:nth-child(odd) {
   background-color: #dce5b8;
 }
@@ -274,6 +316,8 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
 .All-drinks .category-card:nth-child(even) {
   background-color: #f5d5e0;
 }
+
+/* === Promo Banner === */
 .promo-banner {
   margin-top: 56px;
   background-color: #f5d5e0;
@@ -317,6 +361,8 @@ body[data-page="index"] .starter-panel .starter-links li:last-child a:hover {
   transform: translateY(-2px);
 }
 
+/* === Homepage Footer === */
+/* Scoped to index so .container.site-footer on admin pages keeps base.css styling. */
 body[data-page="index"] .container.site-footer {
   max-width: 100%;
   width: 100%;
@@ -331,7 +377,6 @@ body[data-page="index"] .container.site-footer {
   justify-content: space-between;
   gap: 32px;
 }
-
 
 .site-footer .logo h2 {
   font-size: 20px;
@@ -355,7 +400,6 @@ body[data-page="index"] .container.site-footer {
   gap: 14px;
 }
 
-/* Top row of links */
 .site-footer .navigation {
   display: flex;
   align-items: center;
@@ -375,7 +419,6 @@ body[data-page="index"] .container.site-footer {
   color: #ffd400;
 }
 
-/* Bottom note + Staff demo link */
 .site-footer .footer-note {
   display: flex;
   align-items: center;
@@ -396,7 +439,8 @@ body[data-page="index"] .container.site-footer {
   text-decoration: underline;
 }
 
-/* Stack columns on smaller screens */
+/* === Mobile Responsive Rules === */
+/* Stack multi-column sections vertically on tablet/phone screens. */
 @media (max-width: 768px) {
   body[data-page="index"] .starter-panel {
     flex-direction: column;

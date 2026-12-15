@@ -4,15 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | TUBE Coffee</title>
+
+  <!-- Google Fonts: DM Sans for body text, Plus Jakarta Sans for headings -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Shared base styles, homepage-specific styles, and ES module script -->
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/home.css">
   <script type="module" src="js/home.js"></script>
 </head>
+<!-- data-page="index" identifies the homepage for CSS scoping and home.js -->
 <body data-page="index">
+  <!-- Accessibility skip link (hidden off-screen until keyboard-focused) -->
   <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Navigation Bar -->
   <header class="site-header">
     <div class="container header-content">
       <a class="site-name" href="index.html">TUBE COFFEE</a>
@@ -20,39 +28,34 @@
         <a href="index.html" aria-current="page">Home</a>
         <a href="html/menu.html">Menu</a>
         <a href="html/offers.html">Offers</a>
+        <!-- Bag count is updated dynamically by home.js -->
         <a href="html/cart.html">Bag (0)</a>
       </nav>
     </div>
   </header>
 
   <main class="container page" id="main">
-    
-
-    <!-- Member 1. Add the homepage hero, featured drinks, and offers from Figma. -->
+    <!-- Hero Banner -->
     <section class="starter-panel" aria-label="Starter content">
       <div class="hero-content">
-        <h1>A LITTLE JOY, <br>
-        IN EVERY CUP.</h1>
-        <p>Bright days start with your favorite drink.
-        Pick a cup and make it yours.</p>
-      
-      
+        <h1>A LITTLE JOY, <br>IN EVERY CUP.</h1>
+        <p>Bright days start with your favorite drink. Pick a cup and make it yours.</p>
+
         <nav aria-label="Related starter pages">
           <ul class="starter-links">
             <li><a href="html/menu.html">shop now</a></li>
             <li><a href="html/offers.html">view offers</a></li>
-            
           </ul>
         </nav>
       </div>
+
       <div class="hero-media">
         <img src="../assets/Tube-alldrinks.jpg" alt="alldrinks">
       </div>
     </section>
 
+    <!-- New Arrivals (drink cards are injected into #newDrinks by home.js) -->
     <section class="arrivals-section" aria-label="New arrivals">
-      
-      <!-- Top Title Row -->
       <div class="section-header">
         <div>
           <span class="section-eyebrow">NEW ARRIVALS</span>
@@ -65,6 +68,7 @@
       <div class="drink-list" id="newDrinks"></div>
     </section>
 
+    <!-- Drink Categories (links pass ?category=<slug> to filter the menu page) -->
     <section class="Type-drinks" aria-label="Drink categories and offers">
       <div class="Find-drinks">
         <h2>Find your kind of happy</h2>
@@ -80,6 +84,7 @@
         <a href="html/menu.html?category=special-drinks" class="category-card">Special drinks</a>
       </div>
 
+      <!-- Promo Banner -->
       <div class="promo-banner">
         <div class="promo-text">
           <h2>A treat worth sharing.</h2>
@@ -89,6 +94,8 @@
       </div>
     </section>
   </main>
+
+  <!-- Site Footer & Staff Demo Link -->
   <footer class="container site-footer">
     <div class="logo">
       <h2>TUBE COFFEE</h2>
@@ -112,4 +119,3 @@
   </footer>
 </body>
 </html>
-

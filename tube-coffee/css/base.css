@@ -1,3 +1,4 @@
+/* === Theme color & layout CSS variables === */
 :root {
   color-scheme: light;
   --color-background: #fbf6ed;
@@ -8,6 +9,7 @@
   --content-width: 72rem;
 }
 
+/* === Base reset, typography, and keyboard focus outline === */
 * {
   box-sizing: border-box;
 }
@@ -25,11 +27,13 @@ a {
   text-underline-offset: 0.2em;
 }
 
+/* Visible keyboard focus ring for accessibility */
 :focus-visible {
   outline: 2px solid var(--color-text);
   outline-offset: 4px;
 }
 
+/* === Centered container & shared site header/nav === */
 .container {
   width: min(calc(100% - 2rem), var(--content-width));
   margin-inline: auto;
@@ -68,6 +72,7 @@ a {
   border-radius: 0.5rem;
 }
 
+/* === Accessibility skip link (hidden off-screen until focused) === */
 .skip-link {
   position: absolute;
   z-index: 1;
@@ -81,6 +86,7 @@ a {
   transform: translateY(0);
 }
 
+/* === Page spacing, starter panel, and shared footer === */
 .page {
   padding-block: clamp(1.5rem, 6vw, 4rem);
 }
@@ -110,4 +116,3 @@ a {
   padding-block: 1rem;
   border-top: 1px solid var(--color-border);
 }
-
