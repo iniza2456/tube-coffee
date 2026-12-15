@@ -19,48 +19,58 @@ function displayNewDrinks(){
         return ;
     }
 
+    container.replaceChildren();
+
     products
         .filter(product => product.active)
         .forEach(product => {
-
             const card = document.createElement("article");
-
             card.className = "drink-card";
 
-            card.innerHTML = `
-                <div class="drink-thumb">
-                    <img src="${product.image}" alt="${product.name}">
-                </div>
+            const thumb = document.createElement("div");
+            thumb.className = "drink-thumb";
+            if (product.image) {
+                const img = document.createElement("img");
+                img.src = product.image;
+                img.alt = product.name;
+                thumb.appendChild(img);
+            }
 
-                <div class="drink-body">
+            const body = document.createElement("div");
+            body.className = "drink-body";
 
-                    <div class="drink-meta">
-                        <h3>${product.name}</h3>
+            const meta = document.createElement("div");
+            meta.className = "drink-meta";
 
-                        <span class="drink-price">
-                            $${(product.priceCents / 100).toFixed(2)}
-                        </span>
-                    </div>
+            const title = document.createElement("h3");
+            title.textContent = product.name;
 
-                    <p>${product.description}</p>
+            const price = document.createElement("span");
+            price.className = "drink-price";
+            price.textContent = `$${(product.priceCents / 100).toFixed(2)}`;
 
-                    <div class="drink-actions">
+            meta.append(title, price);
 
-                        <a href="html/drink.html?id=${product.id}" class="btn-detail">
-                            View detail
-                        </a>
+            const desc = document.createElement("p");
+            desc.textContent = product.description;
 
-                        <button 
-                            type="button"
-                            class="btn-cart"
-                            data-id="${product.id}">
-                            Add to cart
-                        </button>
+            const actions = document.createElement("div");
+            actions.className = "drink-actions";
 
-                    </div>
-                </div>
-            `;
+            const detailLink = document.createElement("a");
+            detailLink.href = `html/drink.html?id=${encodeURIComponent(product.id)}`;
+            detailLink.className = "btn-detail";
+            detailLink.textContent = "View detail";
 
+            const cartBtn = document.createElement("button");
+            cartBtn.type = "button";
+            cartBtn.className = "btn-cart";
+            cartBtn.dataset.id = product.id;
+            cartBtn.textContent = "Add to cart";
+
+            actions.append(detailLink, cartBtn);
+            body.append(meta, desc, actions);
+            card.append(thumb, body);
             container.appendChild(card);
         });
 }
