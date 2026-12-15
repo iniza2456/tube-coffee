@@ -66,8 +66,6 @@ a {
 
 .site-nav [aria-current="page"] {
   border-radius: 0.5rem;
-  background: var(--color-accent);
-  font-weight: 650;
 }
 
 .skip-link {

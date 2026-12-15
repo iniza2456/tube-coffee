@@ -1,2 +1,435 @@
 /* Member 1 owns styles for homepage, shared navigation, staff sign-in, and dashboard. */
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #1a1a1a;
+}
 
+h1, h2, h3, .site-name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+}
+.site-header{
+    display: flex;
+    padding: 10px;
+}
+.header-content{
+    display :flex ;
+    align-items: center;
+}
+.site-nav{
+    display: flex;
+    align-items: center;
+    flex: 1 ;
+    gap: 32px;
+}
+.site-nav a:last-child{
+    margin-left: auto;
+    border-radius: 2px;
+    background-color: var(--color-accent);
+    padding: 10px 28px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.site-nav a:first-child{
+    margin-left: auto;
+}
+.site-nav a{
+    color: var(--color-text);
+    padding: 8px 14px;
+    text-decoration: none;
+}
+.starter-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background-color:var(--color-accent);
+  border-radius: 28px;
+  padding: 28px 32px 28px 56px;
+  margin: 10px 5px 0 5px;
+  
+}
+
+
+/* Left column */
+.hero-content {
+  flex: 1;
+  color: #1a1a1a;
+}
+
+.hero-content h1 {
+  font-size: 64px ;
+  font-weight: 600;
+  line-height: 1.08;
+  margin: 0 0 20px 0;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 340px;
+  margin: 0 0 32px 0;
+}
+
+/* Button list */
+.starter-panel .starter-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Base style for BOTH links */
+.starter-panel .starter-links a {
+  text-decoration: none;
+  color:var(--color-text);
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 32px;
+  border-radius: 999px;
+  background-color: transparent;
+  display: inline-block;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.starter-panel .starter-links a:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.starter-panel .starter-links li:last-child a:hover {
+  background-color: #f4f4f4;
+}
+
+/* Right column image */
+.hero-media {
+  flex: 0 0 44%;
+  max-width: 460px;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 481;
+  width: 505;
+  display: block;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.new-arrivals{
+    color: brown;
+    margin-left: auto;
+}
+.new-menu h1{
+    font-weight: 700;
+    color: #1a1a1a;
+}
+.arrivals-section{
+    margin-top: 56px;
+    padding: 0 15px 0 15px;
+    margin: 0 10px 0 15px;
+}
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.section-eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #8c5a2b;
+  margin-bottom: 6px;
+}
+.section-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0;
+}
+.section-subtitle {
+  margin: 6px 0 15px 0px;
+  font-size: 15px;
+  color: #555;
+}
+.view-all-link{
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: 700;
+    font-size: 15px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #ffd400;   
+    margin-bottom: 10px;
+}
+.view-all-link:hover {
+  opacity: 0.75;
+}
+.drink-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.drink-card {
+  flex: 1 1 280px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+.drink-thumb {
+  width: 100%;
+  height: 220px;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #f7f3eb;
+  margin-bottom: 16px;
+}
+.drink-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.drink-meta{
+    display: flex;
+    flex-direction: column;
+
+}
+.drink-meta h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+.drink-price {
+  font-size: 16px;
+  
+  color: #1f1818;
+  margin: 10px 0 15px 0;
+}
+.drink-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.btn-detail,
+.btn-cart {
+  flex: 1;
+  text-align: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.btn-detail:hover {
+  background-color: var(--color-accent);
+}
+.btn-detail{
+    background-color: var(--color-surface);
+}
+.btn-cart{
+    border: none;
+    background-color: var(--color-accent);
+}
+.btn-cart:hover {
+  border: none;
+  background-color: var(--color-surface);
+  transform: translateY(-1px);
+}
+
+.Type-drinks {
+  margin-top: 60px;
+  padding: 0 15px 0 15px;
+  margin: 0 10px 0 15px;
+}
+.Find-drinks h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0 0 6px 0;
+}
+.Find-drinks p {
+  font-size: 15px;
+  color: #666;
+  margin: 0 0 24px 0;
+}
+.All-drinks {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.All-drinks .category-card {
+  flex: 1 1 160px;
+  height: 100px;
+  border-radius: 18px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 700;
+  font-size: 16px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.All-drinks .category-card:nth-child(odd) {
+  background-color: #dce5b8;
+}
+
+.All-drinks .category-card:nth-child(even) {
+  background-color: #f5d5e0;
+}
+.promo-banner {
+  margin-top: 56px;
+  background-color: #f5d5e0;
+  border-radius: 26px;
+  padding: 52px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.promo-text h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0 0 10px 0;
+}
+
+.promo-text p {
+  font-size: 15px;
+  color: #333;
+  margin: 0;
+}
+
+/* Yellow "See coupons" pill button */
+.btn-coupons {
+  background-color: #ffd400;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 36px;
+  border-radius: 999px;
+  white-space: nowrap;
+  display: inline-block;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-coupons:hover {
+  background-color: #f2c800;
+  transform: translateY(-2px);
+}
+
+/* Stack banner on small screens */
+@media (max-width: 768px) {
+  .promo-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 28px;
+  }
+}
+
+.container.site-footer {
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #222222;
+  color: #ffffff;
+  min-height: 200px;
+  margin: 72px 0 0 0;
+  padding: 48px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+
+.site-footer .logo h2 {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+
+.site-footer .logo p {
+  font-size: 14px;
+  color: #b5b5b5;
+  margin: 0;
+}
+
+/* Right links block pushed to the far right */
+.site-footer .footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+/* Top row of links */
+.site-footer .navigation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.site-footer .navigation a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.site-footer .navigation a:hover {
+  color: #ffd400;
+}
+
+/* Bottom note + Staff demo link */
+.site-footer .footer-note {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: #9e9e9e;
+}
+
+.site-footer .staff-link {
+  color: #9e9e9e;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer .staff-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Stack columns on smaller screens */
+@media (max-width: 768px) {
+  .container.site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 28px;
+  }
+
+  .site-footer .footer-right {
+    align-items: flex-start;
+  }
+}
