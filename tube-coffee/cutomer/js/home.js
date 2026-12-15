@@ -46,7 +46,7 @@ function displayNewDrinks(){
 
                     <div class="drink-actions">
 
-                        <a href="drink.html?id=${product.id}" class="btn-detail">
+                        <a href="html/drink.html?id=${product.id}" class="btn-detail">
                             View detail
                         </a>
 
@@ -106,7 +106,7 @@ function updateCartCount() {
     );
 
     const cartLink = document.querySelector(
-        '.site-nav a[href="cart.html"]'
+        '.site-nav a[href="html/cart.html"]'
     );
 
     if (cartLink) {
