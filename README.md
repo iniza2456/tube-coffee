@@ -1,7 +1,5 @@
 # TUBE Coffee Frontend Starter
 
-hehehe
-
 Build the coffee ordering demo with plain HTML, CSS, and JavaScript. All website files live in [tube-coffee](tube-coffee/). The starter includes page layouts, navigation, sample products and coupons, and a shared browser storage module. Replace the starter panels with the screens from [the TUBE Coffee Figma file](https://www.figma.com/design/mWIztI7NVn43tZIy4DSgTn/Coffee-ordering-system?node-id=7-13).
 
 ## Run the starter locally
@@ -93,4 +91,3 @@ Open a pull request into **main**. In the description, list the pages you change
 
 In one browser profile, edit a product as staff, customize it as a customer, add it to the cart, apply **WELCOME10**, complete a demo payment, and update the order status as staff. Repeat at a mobile width and refresh to check that the data persists. GitHub shares the code. Sample products and coupons start from the same defaults on each machine, while orders and edits stay in the browser that created them.
 
-hahaha
