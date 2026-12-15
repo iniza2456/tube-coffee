@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | TUBE Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/home.css">
   <script type="module" src="js/home.js"></script>
@@ -12,32 +15,100 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-content">
-      <a class="site-name" href="index.html">TUBE Coffee</a>
+      <a class="site-name" href="index.html">TUBE COFFEE</a>
       <nav class="site-nav" aria-label="Customer navigation">
         <a href="index.html" aria-current="page">Home</a>
         <a href="html/menu.html">Menu</a>
         <a href="html/offers.html">Offers</a>
-        <a href="html/cart.html">Bag</a>
+        <a href="html/cart.html">Bag (0)</a>
       </nav>
     </div>
   </header>
 
   <main class="container page" id="main">
-    <h1>Home</h1>
+    
+
     <!-- Member 1. Add the homepage hero, featured drinks, and offers from Figma. -->
     <section class="starter-panel" aria-label="Starter content">
-      <p>Add the homepage hero, featured drinks, and offers from Figma.</p>
-      <nav aria-label="Related starter pages">
-        <ul class="starter-links">
-          <li><a href="html/menu.html">Menu</a></li>
-          <li><a href="html/offers.html">Offers</a></li>
-        </ul>
-      </nav>
+      <div class="hero-content">
+        <h1>A LITTLE JOY, <br>
+        IN EVERY CUP.</h1>
+        <p>Bright days start with your favorite drink.
+        Pick a cup and make it yours.</p>
+      
+      
+        <nav aria-label="Related starter pages">
+          <ul class="starter-links">
+            <li><a href="html/menu.html">shop now</a></li>
+            <li><a href="html/offers.html">view menu</a></li>
+            
+          </ul>
+        </nav>
+      </div>
+      <div class="hero-media">
+        <img src="../assets/Tube-alldrinks.jpg" alt="alldrinks">
+      </div>
     </section>
+  
   </main>
+  <section class="arrivals-section" aria-label="New arrivals">
+      
+      <!-- Top Title Row -->
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">NEW ARRIVALS</span>
+          <h2>Fresh on the menu</h2>
+          <p class="section-subtitle">Meet your new favorite</p>
+        </div>
+        <a href="html/menu.html" class="view-all-link">View all</a>
+      </div>
 
+      <div class="drink-list" id="newDrinks"></div>
+    </section>
+
+    <section class="Type-drinks" aria-label="Drink categories and offers">
+      <div class="Find-drinks">
+        <h2>Find your kind of happy</h2>
+        <p>Explore by category</p>
+      </div>
+
+      <div class="All-drinks">
+        <a href="html/drink.html" class="category-card">Coffee</a>
+        <a href="html/drink.html" class="category-card">Matcha</a>
+        <a href="html/drink.html" class="category-card">Tea</a>
+        <a href="html/drink.html" class="category-card">Fruit drinks</a>
+        <a href="html/drink.html" class="category-card">Yogurt</a>
+        <a href="html/drink.html" class="category-card">Special drinks</a>
+      </div>
+
+      <div class="promo-banner">
+        <div class="promo-text">
+          <h2>A treat worth sharing.</h2>
+          <p>Discover sample offers for your next pickup.</p>
+        </div>
+        <a href="html/offers.html" class="btn-coupons">See coupons</a>
+      </div>
+    </section>
   <footer class="container site-footer">
-    <a href="../admin/html/login.html">Staff demo</a>
+    <div class="logo">
+      <h2>TUBE COFFEE</h2>
+      <p>A little joy in every cup.</p>
+    </div>
+
+    <div class="footer-right">
+      <nav class="navigation" aria-label="Footer navigation">
+        <a href="index.html">Explore</a>
+        <a href="html/menu.html">Menu</a>
+        <a href="html/offers.html">Coupons</a>
+        <a href="html/cart.html">Your cart</a>
+      </nav>
+
+      <div class="footer-note">
+        <span>Please support us</span>
+        <span>·</span>
+        <a href="../admin/html/login.html" class="staff-link">Staff demo</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
